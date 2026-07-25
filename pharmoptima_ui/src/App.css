@@ -1,0 +1,5 @@
+/* Enterprise shell — full-width layout, no centering constraints */
+#root {
+  width: 100%;
+  min-height: 100vh;
+}

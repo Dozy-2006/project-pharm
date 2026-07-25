@@ -1,0 +1,71 @@
+# ── macOS ──────────────────────────────────────────────────────────────────────
+.DS_Store
+__MACOSX/
+._*
+
+# ── Python ─────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+ENV/
+
+# ── Machine-learning / data artefacts ──────────────────────────────────────────
+*.pkl
+*.pt
+*.bin
+*.onnx
+*.faiss
+*.npy
+*.npz
+
+# ── Databases ──────────────────────────────────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+
+# ── Node / Vite ────────────────────────────────────────────────────────────────
+node_modules/
+dist/
+.vite/
+
+# ── Logs & temp files ──────────────────────────────────────────────────────────
+*.log
+*.txt
+*.tmp
+build_error*.txt
+vite_log*.txt
+temp_*.txt
+extracted_text.txt
+pdf*.txt
+
+# ── IDE / Editor ───────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*~
+
+# ── Environment / secrets ──────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── OS ─────────────────────────────────────────────────────────────────────────
+Thumbs.db
+desktop.ini
+
+*.db-shm
+*.db-wal
+
+# Prescription uploads (health data) + control-plane DB folder contents
+uploads/
+pharmoptima_core/data/platform/*.db*
